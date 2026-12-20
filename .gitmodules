@@ -1690,6 +1690,10 @@
 	path = JsonForms
 	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/JsonForms
 	branch = .
+[submodule "JsonFormsAceEditor"]
+	path = JsonFormsAceEditor
+	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/JsonFormsAceEditor
+	branch = .
 [submodule "Kartographer"]
 	path = Kartographer
 	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/Kartographer
@@ -1829,6 +1833,10 @@
 [submodule "LookupUser"]
 	path = LookupUser
 	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/LookupUser
+	branch = .
+[submodule "Loom"]
+	path = Loom
+	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/Loom
 	branch = .
 [submodule "LoopFunctions"]
 	path = LoopFunctions
@@ -2545,6 +2553,10 @@
 [submodule "ProtectionIndicator"]
 	path = ProtectionIndicator
 	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/ProtectionIndicator
+	branch = .
+[submodule "PublicationManager"]
+	path = PublicationManager
+	url = https://gerrit.wikimedia.org/r/mediawiki/extensions/PublicationManager
 	branch = .
 [submodule "PurgeClickThrough"]
 	path = PurgeClickThrough
